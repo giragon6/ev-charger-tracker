@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "pages/_app.js", "pages/api/getAllData.js"  ],
   "exclude": ["node_modules"]
 }
