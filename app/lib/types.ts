@@ -5,7 +5,7 @@ export type Charger = {
 
 export type ChargerPort = {
     id: number;
-    chargerId: string;
+    chargerId: number;
     status: PortStatus;
     user: User | null;
 }
