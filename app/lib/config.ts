@@ -1,0 +1,1 @@
+export const DB_NAME = "dur_ev_app"
